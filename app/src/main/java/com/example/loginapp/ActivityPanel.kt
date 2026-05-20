@@ -1,6 +1,9 @@
 package com.example.loginapp
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -17,8 +20,13 @@ class ActivityPanel : AppCompatActivity() {
             insets
         }
         val nome = intent.getStringExtra("nome")
-
         val título = findViewById<TextView>(R.id.textViewTítulo)
         título.text = "Olá usuário $nome"
+
+        val btnBoleto = findViewById<Button>(R.id.btnBoleto)
+        btnBoleto.setOnClickListener {
+            val intent = Intent(this, BoletoActivity::class.java)
+            startActivity(intent)
+        }
     }
 }

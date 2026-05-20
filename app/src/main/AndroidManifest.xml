@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.LoginApp">
         <activity
+            android:name=".BoletoActivity"
+            android:exported="false" />
+        <activity
             android:name=".ActivityPanel"
             android:exported="false" />
         <activity
